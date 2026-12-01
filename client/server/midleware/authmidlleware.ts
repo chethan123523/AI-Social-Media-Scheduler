@@ -30,12 +30,12 @@ export const protect = async (
       next();
     } catch (error: any) {
       res.status(401).json({
-        message: error?.message || "Not authorized, token failed",
+        message: error?.message || "Not Authorized, token failed",
       });
     }
   } else {
     res.status(401).json({
-      message: "Not authorized, no token",
+      message: "Not Authorized, no token",
     });
   }
 };
