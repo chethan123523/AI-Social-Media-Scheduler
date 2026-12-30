@@ -11,7 +11,7 @@ import { initScheduler } from "./services/schedulerservice.js";
 
 
 const app = express();
-//db connection
+
 await connectDB()
 
 
