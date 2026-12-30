@@ -14,7 +14,7 @@ const app = express();
 //db connection
 await connectDB()
 
-// Middleware
+
 app.use(cors())
 app.use(express.json());
 
